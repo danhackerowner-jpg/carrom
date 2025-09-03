@@ -1,0 +1,22 @@
+body {
+  text-align: center;
+  background: radial-gradient(circle, #f5f5dc, #d2b48c);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+canvas {
+  border: 10px solid #8b4513;
+  background-color: #fff8dc;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
